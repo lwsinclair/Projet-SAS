@@ -1,0 +1,31 @@
+
+  Obs   DATE_SAS
+-----  ---------
+    1  10APR2020
+    2  11APR2020
+    3  12APR2020
+    4  13APR2020
+    5  14APR2020
+
+... 26 more observations (showing 5 of 31)
+
+  Obs   DATE_SAS       AJD1  QUARTER  DATEQUARTER   JULD    JULD7   DATEJUL1   DATEJUL2  WEEKD  WEEK1  WEEK2  WEEK3  WEEK4
+-----  ---------  ---------  -------  -----------  -----  -------  ---------  ---------  -----  -----  -----  -----  -----
+    1  10APR2020  11JUN2026        2    01APR2020  20101  2020101  10APR2020  10APR2020      6     14     14     15     15
+    2  11APR2020  11JUN2026        2    01APR2020  20102  2020102  11APR2020  11APR2020      7     14     14     15     15
+    3  12APR2020  11JUN2026        2    01APR2020  20103  2020103  12APR2020  12APR2020      1     15     15     15     15
+    4  13APR2020  11JUN2026        2    01APR2020  20104  2020104  13APR2020  13APR2020      2     15     15     16     16
+    5  14APR2020  11JUN2026        2    01APR2020  20105  2020105  14APR2020  14APR2020      3     15     15     16     16
+
+... 26 more observations (showing 5 of 31)
+
+  Obs   DATE_SAS       AJD1  ANNEEDIF5  JOURDIF5  SEMAINEDIF  MOISDIF_PAIRE1  MOISDIF_PAIRE2  MOISDIF_PAIRE3  MOISDIF_PAIRE4  MOISDIF_PAIRE5
+-----  ---------  ---------  ---------  --------  ----------  --------------  --------------  --------------  --------------  --------------
+    1  10APR2020  11JUN2026          6      2253           9       01JUN2020       01JUN2020       15JUN2020       30JUN2020       10JUN2020
+    2  11APR2020  11JUN2026          6      2252           9       01JUN2020       01JUN2020       15JUN2020       30JUN2020       11JUN2020
+    3  12APR2020  11JUN2026          6      2251           8       01JUN2020       01JUN2020       15JUN2020       30JUN2020       12JUN2020
+    4  13APR2020  11JUN2026          6      2250           8       01JUN2020       01JUN2020       15JUN2020       30JUN2020       13JUN2020
+    5  14APR2020  11JUN2026          6      2249           9       01JUN2020       01JUN2020       15JUN2020       30JUN2020       14JUN2020
+
+... 26 more observations (showing 5 of 31)
+

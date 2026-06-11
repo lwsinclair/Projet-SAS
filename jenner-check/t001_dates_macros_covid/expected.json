@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-11T21:22:00Z",
+  "_captured_run_id": "r_019eb88ec0e271b2aee26c9bc8009c96",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA covid_table",
+    "NOTE: Wrote covid_table (31 rows, 7 columns).",
+    "NOTE: DATA date3",
+    "NOTE: PROC SORT data=date3",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

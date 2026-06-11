@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_dates_macros_covid",
+  "source_file": "11205586_final.sas",
+  "source_blob_sha": "e0888f5f86f8032c706567a85507d735d5358da7",
+  "source_commit": "4f3692f0e4e3cc6b0cbb78a65ddc4dc25111bb19",
+  "tier": "real_data",
+  "notes": "SAS date manipulation and macro project analyzing COVID-19 hospitalization data in Quebec. External CSV path rewritten to inline DATALINES with 31 rows of simulated Quebec RSS hospitalization data. Exercises mdy(), input(), informat MMDDYY10., juldate/juldate7/datejul, qtr(), yyq(), intck(), intnx(), and macros Total, Total_var, intervalle with call symputx."
+}

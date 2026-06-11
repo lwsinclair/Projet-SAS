@@ -1,0 +1,169 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA covid_table
+
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: Read 31 rows from DATALINES.
+NOTE: Wrote covid_table (31 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA date
+
+
+NOTE: Read 31 rows from covid_table.
+NOTE: Wrote date (31 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA date1
+
+
+NOTE: Read 31 rows from covid_table.
+NOTE: Wrote date1 (31 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=date1
+
+NOTE: PROC PRINT completed: 5 observations printed, 1 variables
+NOTE: DATA date2
+
+
+NOTE: Read 31 rows from date1.
+NOTE: Wrote date2 (31 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=date2
+
+NOTE: PROC PRINT completed: 5 observations printed, 13 variables
+NOTE: DATA date3
+
+
+NOTE: Read 31 rows from date2.
+NOTE: Wrote date3 (31 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=date3
+
+NOTE: PROC PRINT completed: 5 observations printed, 10 variables
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=date3
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 31 rows from date3.
+NOTE: Wrote test (31 rows, 32 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA test
+
+
+NOTE: Read 31 rows from test.
+NOTE: Wrote test (10 rows, 33 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=date3
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 31 rows from date3.
+NOTE: Wrote test (31 rows, 32 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA test
+
+
+NOTE: Read 31 rows from test.
+NOTE: Wrote test (10 rows, 33 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+nombre total de personnes hospitalisees au quebec = 16582
+nombre total pour ACT_Total_RSS99 = 16582
+nombre total pour ACT_Total_RSS99 = 16582
+nombre total pour ACT_Hsi_RSS99 = 16582
+nombre total pour ACT_Si_RSS99 = 14119
+total hospitalisations entre 10FEB2021 et 19MAR2021 pour ACT_Si_RSS99 = 1308
+augmentation moyenne entre 10FEB2021 et 19MAR2021 pour ACT_Total_RSS06 = -2
+le contenu de annee est 2020
+le contenu de anneesuivante est 2021
+total hospitalisations = 16582
+NOTE: PROC MEANS
+NOTE: Output dataset somme has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from somme.
+NOTE: Wrote _null_ (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
